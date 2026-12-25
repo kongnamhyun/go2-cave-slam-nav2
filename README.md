@@ -1,3 +1,5 @@
+> 팀 프로젝트로 공동 수행했습니다. 원본 레포: [boseon25/go2-cave-slam-nav2](https://github.com/boseon25/go2-cave-slam-nav2)
+
 # 동굴 재난 탐사 및 인명·위험물 탐지 로봇 (Capstone)
 
 Unitree Go2(사족보행 로봇)를 Gazebo Classic(ROS 2 Humble) 위에서 시뮬레이션하여,
